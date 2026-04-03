@@ -1,0 +1,14 @@
+C:\datetimezone\bin\Debug\net10.0\datetimezone.exe
+C:\datetimezone\bin\Debug\net10.0\datetimezone.deps.json
+C:\datetimezone\bin\Debug\net10.0\datetimezone.runtimeconfig.json
+C:\datetimezone\bin\Debug\net10.0\datetimezone.dll
+C:\datetimezone\bin\Debug\net10.0\datetimezone.pdb
+C:\datetimezone\obj\Debug\net10.0\datetimezone.GeneratedMSBuildEditorConfig.editorconfig
+C:\datetimezone\obj\Debug\net10.0\datetimezone.AssemblyInfoInputs.cache
+C:\datetimezone\obj\Debug\net10.0\datetimezone.AssemblyInfo.cs
+C:\datetimezone\obj\Debug\net10.0\datetimezone.csproj.CoreCompileInputs.cache
+C:\datetimezone\obj\Debug\net10.0\datetimezone.dll
+C:\datetimezone\obj\Debug\net10.0\refint\datetimezone.dll
+C:\datetimezone\obj\Debug\net10.0\datetimezone.pdb
+C:\datetimezone\obj\Debug\net10.0\datetimezone.genruntimeconfig.cache
+C:\datetimezone\obj\Debug\net10.0\ref\datetimezone.dll
